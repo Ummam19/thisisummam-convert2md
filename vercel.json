@@ -1,0 +1,9 @@
+{
+  "installCommand": "npm install --omit=dev --no-audit --no-fund",
+  "rewrites": [
+    { "source": "/convert2md/assets/:path*", "destination": "/assets/:path*" },
+    { "source": "/convert2md/favicon.svg", "destination": "/favicon.svg" },
+    { "source": "/convert2md/__grok/:path*", "destination": "/__grok/:path*" },
+    { "source": "/convert2md/click.mp3", "destination": "/click.mp3" }
+  ]
+}
